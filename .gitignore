@@ -1,0 +1,8 @@
+node_modules/
+.vercel/
+*.tgz
+temp_*
+tests/
+generate_index.py
+pieces_svg.json
+chess_module.js
